@@ -1,0 +1,18 @@
+.container {
+  height: 150px;
+  display: flex;
+  background-color: rgb(187, 144, 189);
+}
+
+.box {
+  background-color: rgb(255, 160, 148);
+  border: 1px solid rgb(243, 142, 189);
+}
+
+.box1,.box3{
+  flex-grow: 1;
+}
+
+.box2{
+  flex-grow: 0;
+}

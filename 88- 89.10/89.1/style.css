@@ -1,0 +1,13 @@
+* {
+    font-size: 1.5rem;
+  }
+  
+  .container {
+    display: flex;
+    background-color: rgb(255, 169, 169);
+    gap: 40px;
+  }
+  
+  .box {
+    background-color: rgb(176, 176, 255);
+  }

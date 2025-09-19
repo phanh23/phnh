@@ -1,0 +1,20 @@
+.container {
+    height: 400px;
+    display: flex;
+    background-color: rgb(165, 255, 255);
+    /* flex-wrap: nowrap; */
+    flex-wrap: wrap;
+    /* flex-wrap: wrap-reverse; */
+    /* align-content: stretch; */
+    /* align-content: flex-start; */
+    /* align-content: flex-end; */
+    /* align-content: center; */
+    /* align-content: space-around; */
+    align-content: space-between;
+  }
+  
+  .box {
+    width: 30%;
+    background-color: rgb(156, 156, 179);
+    border: 1px solid rgb(0, 0, 0);
+  }

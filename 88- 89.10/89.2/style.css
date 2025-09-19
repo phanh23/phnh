@@ -1,0 +1,23 @@
+
+* {
+    font-size: 1.5rem;
+  }
+  
+  body {
+    margin: 0;
+  }
+  .container {
+    display: flex;
+    /* justify-content: flex-start; */
+    /* justify-content: end; */
+    /* justify-content: center; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    justify-content: space-evenly;
+    background-color: rgb(65, 0, 126);
+  }
+  
+  .box {
+    background-color: rgb(135, 255, 199);
+  }
+  
